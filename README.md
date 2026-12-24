@@ -161,6 +161,47 @@ Full-stack AI application generating structured learning paths via topic decompo
 
 [![animated-line](https://github.com/readme-SVG/animated-line/blob/main/STORAGE/line-svg-FF0000.svg)](https://github.com/readme-SVG/animated-line)
 
+## Recent Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💪 [FitGenius](https://github.com/7parth/FitGenius)
+**AI-powered fitness and wellness platform**
+
+A full-stack fitness platform with personalized workout recommendations, real-time browser pose tracking, AI coaching, nutrition and macro planning, wearable recovery analytics, gamification, and accessibility controls.
+
+**Key Engineering:**
+- Three-stage workout engine: rule-based cold start → content-based matching → TruncatedSVD collaborative filtering
+- Client-side MediaPipe pose analysis for form feedback and rep counting
+- Groq/OpenAI AI coach with wearable and workout context
+- React, FastAPI, Supabase PostgreSQL, and Docker production deployment
+
+`React` · `TypeScript` · `FastAPI` · `Supabase` · `MediaPipe` · `LangChain` · `Scikit-learn` · `Docker`
+
+</td>
+<td width="50%" valign="top">
+
+### 🍽 [MealMate](https://github.com/7parth/mealMate)
+**Voice-first multilingual food ordering assistant**
+
+A voice-first assistant for browsing, cart management, and simulated food ordering across English, Hindi, Marathi, and Hinglish. It also supports Campus Dabba meal plans and a structured judge-trace view for AI actions.
+
+**Key Engineering:**
+- Catalog-grounded speech correction for English and Devanagari-script input
+- Web Speech API with optional local faster-whisper transcription
+- pgvector semantic routing with tiered T0/T1/T2 action safeguards
+- Multi-restaurant carts, OTP demo authentication, and Swiggy MCP integration
+
+`React` · `TypeScript` · `Python` · `FastAPI` · `PostgreSQL` · `pgvector` · `Whisper` · `Docker`
+
+</td>
+</tr>
+</table>
+
+[![animated-line](https://github.com/readme-SVG/animated-line/blob/main/STORAGE/line-svg-38B2AD.svg)](https://github.com/readme-SVG/animated-line)
+
 ## Achievements
 
 | | |
